@@ -1,23 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "procomsolution",
-  "main": "worker.js",
   "compatibility_date": "2026-11-29",
-  "observability": { "enabled": true },
   "assets": {
     "directory": ".",
-    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/article"]
-  },
-  // Réglages non secrets, repris des variables Vercel.
-  // Secret à poser à la main dans Cloudflare : GITHUB_TOKEN
-  // (et RESEND_API_KEY ou BREVO_API_KEY pour l'envoi réel du formulaire).
-  "vars": {
-    "GITHUB_REPO": "Ariion/Procomsolution",
-    "GITHUB_BRANCH": "main",
-    "FIREBASE_PROJECT_ID": "procom-solution",
-    "SITE_ID": "procomsolution"
+    "not_found_handling": "404-page"
   }
 }
